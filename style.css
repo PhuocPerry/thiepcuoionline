@@ -297,3 +297,14 @@ body{font-variant-numeric:lining-nums}
 .sb-date{font-size:.8rem;letter-spacing:4px;color:var(--nau)}
 @keyframes swing{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 @media(max-width:560px){.sign{width:210px}.sb-main{font-size:1.9rem}}
+
+/* cổng hoa quanh ảnh bìa */
+.sign{display:none}
+.cover{padding-top:34px}
+.arch{position:relative;width:min(88%,440px);margin:0 auto}
+.arch img{position:relative;z-index:1;display:block;width:100%!important;margin:0!important}
+.arch-frame{position:absolute;z-index:2;left:-6%;top:-5%;width:112%;height:108%;pointer-events:none;overflow:visible}
+.arch-banner{position:absolute;z-index:3;left:50%;bottom:-18px;transform:translateX(-50%);white-space:nowrap}
+.arch-banner span{display:block;padding:6px 30px;background:#fffaf2;border:1px solid var(--vang);color:var(--nau);
+  font-family:'Great Vibes',cursive;font-size:1.7rem;box-shadow:0 6px 14px rgba(139,107,74,.25);
+  clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%,6% 50%)}
