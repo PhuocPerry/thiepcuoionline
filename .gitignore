@@ -1,2 +1,5 @@
 .vercel
 .vercel
+
+_src/
+node_modules/
