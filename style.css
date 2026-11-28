@@ -381,3 +381,12 @@ body{font-variant-numeric:lining-nums}
 @media(max-width:560px){.gate{padding:62px 26px 22px!important}.gate .g-plaque b{font-size:1.8rem!important}.g-flo{width:44px}.gate .g-plaque{padding:8px 26px 6px!important}.g-bow{top:80px;width:72px}.g-col{width:20px}}
 
 .g-bow{display:none}.g-star.s1{left:4%;top:9%}.g-star.s2{right:4%;top:7%}.g-star.s3{left:0;top:30%}.g-star.s4{right:0;top:28%}
+
+/* địa điểm */
+.loc{display:flex;flex-direction:column;align-items:center;gap:4px;margin:34px auto 22px;text-align:center}
+.loc-ic svg{width:54px;height:54px;padding:9px;border:1px solid var(--vang);border-radius:50%;background:var(--kem);margin-bottom:6px}
+.loc small{font-size:.72rem;letter-spacing:4px;text-transform:uppercase;color:var(--vang)}
+.loc b{font-size:1.35rem;font-weight:600;color:var(--nau)}
+.loc span:last-child{font-size:1.05rem;opacity:.85}
+.loc+.map{margin-top:0}
+.map+.btn{margin-top:20px}
