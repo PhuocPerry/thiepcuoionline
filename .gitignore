@@ -3,3 +3,5 @@
 
 _src/
 node_modules/
+
+.clasp.json
