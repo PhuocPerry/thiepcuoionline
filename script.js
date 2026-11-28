@@ -1,5 +1,5 @@
 // Ngày cưới - sửa ở đây
-const NGAY_CUOI = new Date("2026-12-20T17:30:00");
+const NGAY_CUOI = new Date("2026-12-26T17:30:00");
 
 const env = document.getElementById("envelope");
 const intro = document.getElementById("intro");
