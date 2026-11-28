@@ -285,3 +285,15 @@ body{font-variant-numeric:lining-nums}
 .fam-mid span{flex:1;width:1px;background:linear-gradient(transparent,var(--vang),transparent)}
 .fam-mid svg{width:34px;height:28px}
 @media(max-width:560px){.families{font-size:1rem!important}.families h3{font-size:1.05rem;letter-spacing:2px}.addr{font-size:.85rem!important}}
+
+/* biển treo trên ảnh bìa */
+.cover{position:relative;padding-top:20px}
+.sign{position:relative;z-index:3;width:250px;margin:0 auto -34px;animation:swing 4s ease-in-out infinite;transform-origin:50% 0}
+.sign-str{display:block;width:200px;height:40px;margin:auto}
+.sign-board{display:flex;flex-direction:column;align-items:center;padding:10px 14px 12px;background:var(--noise),#fffaf2;
+  border:1px solid var(--vang);outline:1px solid #e3cfa6;outline-offset:-6px;border-radius:12px;box-shadow:0 8px 18px rgba(139,107,74,.28)}
+.sb-top{font-size:.75rem;letter-spacing:5px;text-transform:uppercase;color:var(--vang)}
+.sb-main{font-size:2.3rem;line-height:1.1;color:var(--nau)}
+.sb-date{font-size:.8rem;letter-spacing:4px;color:var(--nau)}
+@keyframes swing{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@media(max-width:560px){.sign{width:210px}.sb-main{font-size:1.9rem}}
