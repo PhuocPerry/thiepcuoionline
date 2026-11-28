@@ -264,3 +264,8 @@ body{font-variant-numeric:lining-nums}
 .cal i.hl::before{content:none!important}
 .cal i.hl{padding:2px 0!important}
 .cal i.hl svg{width:34px;height:28px;animation:beat 1.4s infinite}
+
+/* tim SVG thay emoji */
+.couple .heart{display:flex;align-items:center;justify-content:center;font-size:0}
+.couple .heart svg{width:22px;height:21px;animation:beat 1.4s infinite}
+.tl-item::before{content:''!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 30'%3E%3Cpath d='M16 28C6 21 2 15.5 2 10 2 5.6 5.4 2.5 9.4 2.5c2.9 0 5.3 1.6 6.6 4 1.3-2.4 3.7-4 6.6-4 4 0 7.4 3.1 7.4 7.5 0 5.5-4 11-14 18z' fill='%23c9a66b'/%3E%3C/svg%3E") center/11px no-repeat,var(--kem)!important}
