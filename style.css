@@ -259,3 +259,8 @@ body{font-variant-numeric:lining-nums}
 .cal-my{letter-spacing:5px;text-transform:uppercase;color:var(--vang);font-size:1rem;margin:-6px 0 18px}
 .cal i.hl{display:flex;align-items:center;justify-content:center;color:#fff}
 .cal i.hl::before{inset:0;display:flex;align-items:center;justify-content:center;font-size:2.1rem;line-height:1}
+
+/* ngày cưới = đôi nhẫn */
+.cal i.hl::before{content:none!important}
+.cal i.hl{padding:2px 0!important}
+.cal i.hl svg{width:34px;height:28px;animation:beat 1.4s infinite}
