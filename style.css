@@ -274,3 +274,14 @@ body{font-variant-numeric:lining-nums}
 .couple .heart{min-width:28px;flex:0 0 28px}
 .couple .heart svg{display:block;flex-shrink:0;min-width:22px}
 .fl{width:60px;height:24px;display:inline-block;vertical-align:middle}
+
+/* hai bên gia đình: trái phải */
+.fam-sub{font-style:italic;color:var(--nau);margin:-4px 0 20px}
+.families{display:grid!important;grid-template-columns:1fr auto 1fr!important;gap:10px!important;align-items:stretch;max-width:600px;margin:auto}
+.families>div:not(.fam-mid){background:#fffaf2;border:1px solid var(--kem-dam);border-radius:14px;padding:18px 10px;position:relative}
+.families>div:not(.fam-mid)::before{content:"";position:absolute;inset:5px;border:1px solid #ecdcbc;border-radius:10px;pointer-events:none}
+.families h3{letter-spacing:3px;color:var(--vang);margin-bottom:8px}
+.fam-mid{display:flex;flex-direction:column;align-items:center;gap:6px}
+.fam-mid span{flex:1;width:1px;background:linear-gradient(transparent,var(--vang),transparent)}
+.fam-mid svg{width:34px;height:28px}
+@media(max-width:560px){.families{font-size:1rem!important}.families h3{font-size:1.05rem;letter-spacing:2px}.addr{font-size:.85rem!important}}
