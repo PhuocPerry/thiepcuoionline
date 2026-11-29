@@ -31,6 +31,12 @@ header p{max-width:480px;margin:auto;color:#6b5844;line-height:1.6}
 .sw{display:flex;justify-content:center;gap:6px;margin-bottom:14px}
 .sw i{width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3px #ddd}
 .go{display:inline-block;padding:9px 26px;border-radius:30px;background:var(--c);color:#fff;font-size:.95rem}
+.thumb{background:radial-gradient(circle at 50% 30%,#fff,#efe5d6);display:flex;align-items:center;justify-content:center;padding:26px 0 18px}
+.thumb::after{display:none}
+.phone{position:relative;width:216px;height:432px;border-radius:30px;background:#1d1714;padding:8px;box-shadow:0 18px 34px rgba(0,0,0,.28),inset 0 0 0 2px #4a3f38;transition:.4s}
+.phone::before{content:"";position:absolute;top:13px;left:50%;width:56px;height:14px;margin-left:-28px;border-radius:10px;background:#1d1714;z-index:2}
+.phone iframe{width:390px;height:780px;border:0;border-radius:42px;transform:scale(.5128);transform-origin:0 0;pointer-events:none;background:#fff}
+.card:hover .phone{transform:translateY(-4px) rotate(-1deg)}
 .kem{--c:#a8844f}.do{--c:#a3161c}
 footer{text-align:center;padding:24px;color:#8b7760;font-size:.85rem}
 </style>
@@ -44,14 +50,14 @@ footer{text-align:center;padding:24px;color:#8b7760;font-size:.85rem}
 </header>
 <main class="grid">
   <a class="card kem" href="thiep-kem/">
-    <div class="thumb"><span class="tag">Mẫu 01</span><img src="thiep-kem/anh/1-anh-bia/bia.jpg" alt="Mẫu kem" loading="lazy"></div>
+    <div class="thumb"><span class="tag">Mẫu 01</span><div class="phone"><iframe src="thiep-kem/" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
     <div class="info"><h2>Kem Thanh Lịch</h2><p>Tông kem vàng đồng nhẹ nhàng, cổng vòm cưới cổ điển</p>
       <div class="sw"><i style="background:#f7efe2"></i><i style="background:#c9a66b"></i><i style="background:#8b6b4a"></i></div>
       <span class="go">Xem demo</span></div>
   </a>
   <a class="card do" href="thiep-do/">
-    <div class="thumb"><span class="tag">Mẫu 02</span><img src="thiep-do/anh/1-anh-bia/bia.jpg" alt="Mẫu đỏ" loading="lazy"></div>
-    <div class="info"><h2>Đỏ Phu Thê</h2><p>Tông đỏ vàng kim truyền thống, phong thư đỏ dấu song hỷ</p>
+    <div class="thumb"><span class="tag">Mẫu 02</span><div class="phone"><iframe src="thiep-do/" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+    <div class="info"><h2>Đỏ Phu Thê</h2><p>Tông đỏ vàng kim truyền thống, thư mời đỏ toàn màn, ảnh bìa tràn viền</p>
       <div class="sw"><i style="background:#a3161c"></i><i style="background:#d4a64a"></i><i style="background:#fbf3e4"></i></div>
       <span class="go">Xem demo</span></div>
   </a>
