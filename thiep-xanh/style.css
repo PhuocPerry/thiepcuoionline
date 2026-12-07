@@ -8,3 +8,4 @@ section.album::after{background:url(anh/6-trang-tri/hoa-ru-trai.webp?v=6) 0 0/12
 section.event::after{background:url(anh/6-trang-tri/hoa-goc-tren.webp?v=8) 0 0/140px no-repeat,url(anh/6-trang-tri/hoa-goc-phai.webp?v=8) 100% 0/140px no-repeat,url(anh/6-trang-tri/hoa-day-duoi.webp?v=8) 50% 100%/min(90%,320px) no-repeat}
 section:not(.hero):not(.red):not(#intro){padding-top:150px!important;padding-bottom:180px!important}
 section.fam:not(.red){padding-bottom:215px!important}
+.iv-in{background:url(anh/6-trang-tri/rong-phuong.webp) center/100% 100% no-repeat}.iv-in .iv-shine{z-index:1}
