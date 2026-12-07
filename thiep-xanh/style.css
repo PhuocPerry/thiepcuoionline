@@ -159,3 +159,7 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 /* chu de len day leo */
 #card h2:has(+.canh-leo){position:relative;z-index:1;margin-bottom:0;line-height:1.3;text-shadow:0 0 6px #0d1e2e,0 0 10px #0d1e2e,0 0 14px #0d1e2e}
 #card h2+.canh-leo{position:relative;z-index:0;width:100%;max-width:400px;margin:-17px auto 30px;opacity:.9;-webkit-mask-image:linear-gradient(90deg,#000 26%,transparent 31%,transparent 69%,#000 74%);mask-image:linear-gradient(90deg,#000 26%,transparent 31%,transparent 69%,#000 74%)}
+/* day leo ngang noi tu cum hoa goc */
+#card .fam .noi{position:absolute;width:calc(100% - 112px);height:auto;margin:0;pointer-events:none}
+#card .fam .noi-tren{left:104px;top:2px}
+#card .fam .noi-duoi{right:104px;bottom:2px;transform:rotate(180deg)}
