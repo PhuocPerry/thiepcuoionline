@@ -163,21 +163,3 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 #card .fam .noi{position:absolute;width:calc(100% - 112px);height:auto;margin:0;pointer-events:none}
 #card .fam .noi-tren{left:104px;top:2px}
 #card .fam .noi-duoi{right:104px;bottom:2px;transform:rotate(180deg)}
-/* hoa tiet khung rong phuong */
-#card .td-hoatiet{position:absolute;inset:0;pointer-events:none;z-index:1}
-#card .td-hoatiet svg{display:block;width:100%;height:auto}
-#card .td-hoatiet span{position:absolute;display:block}
-#card .td-hoatiet .td-khung{inset:10px;border:1px solid rgba(232,208,160,.38)}
-#card .td-hoatiet .td-goc{width:62px}
-#card .td-hoatiet .td-g1{top:5px;left:5px}
-#card .td-hoatiet .td-g2{top:5px;right:5px;transform:scaleX(-1)}
-#card .td-hoatiet .td-g3{bottom:5px;left:5px;transform:scaleY(-1)}
-#card .td-hoatiet .td-g4{bottom:5px;right:5px;transform:scale(-1)}
-#card .td-hoatiet .td-hy{width:68px;left:calc(50% - 34px);top:20px}
-#card .td-hoatiet .td-ke{width:210px;left:calc(50% - 105px);top:334px}
-#card .td-hoatiet .td-ngay{left:0;right:0;top:362px;font-family:'Cormorant Garamond',serif;font-size:1.15rem;letter-spacing:5px;color:#e8d0a0;text-align:center}
-#card .td-hoatiet .td-may{width:112px;bottom:16px;opacity:.6}
-#card .td-hoatiet .td-mt{left:18px}
-#card .td-hoatiet .td-mp{right:18px;transform:scaleX(-1)}
-.td-sao{position:absolute;background:#f6e2b4;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:tdSao 2.6s ease-in-out infinite}
-@keyframes tdSao{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:.95;transform:scale(1.15)}}
