@@ -114,9 +114,34 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 .gift .truoc{left:50px;z-index:2;transform:rotate(-21deg)}
 .gift .sau{right:40px;width:114px;height:208px;top:30px;transform:rotate(23deg)}
 .gift .baolx i{position:absolute;right:58px;top:14px;font-style:normal;color:var(--kem);animation:1.8s ease-in-out infinite blink}
-.gift details[open] .truoc{transform:rotate(-30deg) translateX(-12px)}
-.gift details[open] .sau{transform:rotate(32deg) translateX(12px)}
 @keyframes baoNhun{50%{transform:translateY(-7px)}}
 #card footer .tacgia{position:static;display:block;background:none;margin-top:34px;padding:0;text-align:center;opacity:.65}
 #card footer .tacgia p{font-size:.85rem;margin:0 0 4px}
 #card footer .tacgia a{font-size:.72rem;color:inherit;text-decoration:none}
+.gift .qua-mo{display:block;margin:auto;border:0;background:none;padding:0;color:inherit;font:inherit;font-size:1.15rem;text-transform:uppercase;letter-spacing:1px;cursor:pointer}
+.gift .qua-mo small{display:block;font-size:.72rem;opacity:.65;text-transform:none;margin-top:4px}
+.gift .qua-mo:hover .truoc{transform:rotate(-27deg) translateX(-8px)}
+.gift .qua-mo:hover .sau{transform:rotate(29deg) translateX(8px)}
+/* popup qua mung: vien vang bach kim, nen xanh */
+.qua-pop{width:min(352px,92vw);max-height:94vh;margin:auto;padding:2px;border:0;border-radius:20px;overflow:auto;background:linear-gradient(135deg,#fbf7ea,#c7a45a 18%,#f4f2ee 38%,#a8873f 58%,#eae7df 78%,#c7a45a);box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 40px rgba(232,208,160,.22)}
+.qua-pop[open]{animation:.45s cubic-bezier(.2,.8,.2,1) popQua}
+.qua-pop::backdrop{background:rgba(2,7,12,.8);backdrop-filter:blur(4px)}
+@keyframes popQua{from{opacity:0;transform:translateY(26px) scale(.9)}}
+.qp-in{position:relative;border-radius:18px;padding:24px 22px 24px;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:500;color:#f1e4c4;background:radial-gradient(circle at 50% 0,#1d4260,#0e2a40 45%,#081a29)}
+.qp-in::before{content:"";position:absolute;inset:8px;border:1px solid rgba(232,222,196,.45);border-radius:12px;pointer-events:none}
+.qp-in p{margin:0}
+.qp-x{position:absolute;top:14px;right:14px;z-index:2;width:30px;height:30px;border-radius:50%;border:1px solid rgba(232,222,196,.5);background:rgba(8,26,41,.6);color:#f1e4c4;cursor:pointer}
+.qp-in .qp-script{font-family:'Pinyon Script',cursive;font-size:2.3rem;line-height:1.1;color:#e8d0a0;margin-top:8px}
+.qp-in h3{margin:2px 0 6px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.35rem;letter-spacing:5px;text-transform:uppercase;background:linear-gradient(100deg,#fff8e6,#d3b271 35%,#f6f4ef 55%,#c9a85c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qp-ke{display:flex;align-items:center;justify-content:center;gap:10px;font-size:.45rem;color:#e8d0a0}
+.qp-ke::before,.qp-ke::after{content:"";width:52px;height:1px;background:linear-gradient(90deg,transparent,#e8d0a0)}
+.qp-ke::after{transform:scaleX(-1)}
+.qp-in .qp-loi{font-style:italic;font-size:1.02rem;line-height:1.35;margin:10px 0 14px;opacity:.9}
+.qp-qr{width:184px;margin:0 auto 12px;padding:11px;background:#fff;border-radius:12px;box-shadow:0 0 0 1px #c7a45a,0 0 0 4px #0e2a40,0 0 0 5px #e9e4d6}
+.qp-qr svg{display:block;width:100%;height:auto}
+.qp-qr svg path{stroke:#081a29}
+.qp-in .qp-bank{font-size:.95rem;letter-spacing:4px;text-transform:uppercase;opacity:.75}
+.qp-in .qp-ten{font-size:1.2rem;font-weight:600;letter-spacing:2px;color:#fff6e0;margin-top:2px}
+.qp-in .qp-stk{font-size:1.5rem;letter-spacing:4px;font-variant-numeric:lining-nums;color:#e8d0a0}
+.qp-copy{margin-top:12px;padding:10px 26px;border:0;border-radius:40px;cursor:pointer;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1rem;letter-spacing:1px;color:#0b1f2e;background:linear-gradient(110deg,#f7ecd0,#d3b271 45%,#f4f1e8)}
+
