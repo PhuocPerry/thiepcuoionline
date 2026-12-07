@@ -115,9 +115,10 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 .gift .sau{right:40px;width:114px;height:208px;top:30px;transform:rotate(23deg)}
 .gift .baolx i{position:absolute;right:58px;top:14px;font-style:normal;color:var(--kem);animation:1.8s ease-in-out infinite blink}
 @keyframes baoNhun{50%{transform:translateY(-7px)}}
-#card footer .tacgia{position:static;display:block;background:none;margin-top:34px;padding:0;text-align:center;opacity:.65}
-#card footer .tacgia p{font-size:.85rem;margin:0 0 4px}
-#card footer .tacgia a{font-size:.72rem;color:inherit;text-decoration:none}
+#card footer{padding-bottom:14px}
+#card footer .tacgia{position:static;display:block;background:none;margin-top:90px;padding:0;text-align:center;opacity:.42;line-height:1.5}
+#card footer .tacgia p{font-size:.62rem;margin:0}
+#card footer .tacgia a{font-size:.55rem;color:inherit;text-decoration:none}
 .gift .qua-mo{display:block;margin:auto;border:0;background:none;padding:0;color:inherit;font:inherit;font-size:1.15rem;text-transform:uppercase;letter-spacing:1px;cursor:pointer}
 .gift .qua-mo small{display:block;font-size:.72rem;opacity:.65;text-transform:none;margin-top:4px}
 .gift .qua-mo:hover .truoc{transform:rotate(-27deg) translateX(-8px)}
