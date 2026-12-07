@@ -85,3 +85,23 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 #card .album .dots i.act{background:var(--kem)}
 #card .album .thumbs{padding:0 18px;max-width:400px}
 #card .album .slider{padding-left:calc(50% - 150px);padding-right:calc(50% - 150px)}
+/* rong phuong bay di khi mo thiep */
+.iv-in::before{content:none!important}
+.iv-in>.bays{position:absolute;inset:0;z-index:0;pointer-events:none}
+.bay{position:absolute;width:204px;height:408px;top:calc(50% - 204px);background:center/100% 100% no-repeat;opacity:.3}
+.bay.rong{right:50%;background-image:url(anh/6-trang-tri/rong.webp)}
+.bay.phuong{left:50%;background-image:url(anh/6-trang-tri/phuong.webp)}
+@media(min-width:660px){.bay{width:300px;height:600px;top:calc(50% - 300px)}}
+@keyframes nenTan{0%,25%{background-color:#040a12}90%,100%{background-color:rgba(4,10,18,0)}}
+.invite.flip{animation:nenTan 2.8s linear forwards!important;transform:none!important}
+.invite.flip::after{content:none!important}
+.invite.flip>*{animation:none!important}
+.invite.flip .iv-in{overflow:visible;animation:khungTan 1.6s .5s ease-in forwards!important}
+@keyframes khungTan{to{background-color:transparent;border-color:transparent;box-shadow:none}}
+.invite.flip .iv-in>*:not(.bays){animation:chuTan .7s ease-out forwards!important}
+@keyframes chuTan{to{filter:opacity(0)}}
+.invite.flip .iv-in>.bays{z-index:3}
+.invite.flip .bay.rong{animation:rongBay 2.7s cubic-bezier(.45,0,.75,.4) forwards}
+.invite.flip .bay.phuong{animation:phuongBay 2.7s cubic-bezier(.45,0,.75,.4) forwards}
+@keyframes rongBay{0%{transform:none;opacity:.3}22%{transform:translate(14px,10px) scale(1.08) rotate(3deg);opacity:1}55%{transform:translate(-12vw,-16vh) scale(1.2) rotate(-7deg);opacity:1}100%{transform:translate(-75vw,-105vh) scale(1.5) rotate(-18deg);opacity:0}}
+@keyframes phuongBay{0%{transform:none;opacity:.3}22%{transform:translate(-14px,10px) scale(1.08) rotate(-3deg);opacity:1}55%{transform:translate(12vw,-16vh) scale(1.2) rotate(7deg);opacity:1}100%{transform:translate(75vw,-105vh) scale(1.5) rotate(18deg);opacity:0}}
