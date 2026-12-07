@@ -105,3 +105,4 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 .invite.flip .bay.phuong{animation:phuongBay 2.7s cubic-bezier(.45,0,.75,.4) forwards}
 @keyframes rongBay{0%{transform:none;opacity:.3}22%{transform:translate(14px,10px) scale(1.08) rotate(3deg);opacity:1}55%{transform:translate(-12vw,-16vh) scale(1.2) rotate(-7deg);opacity:1}100%{transform:translate(-75vw,-105vh) scale(1.5) rotate(-18deg);opacity:0}}
 @keyframes phuongBay{0%{transform:none;opacity:.3}22%{transform:translate(-14px,10px) scale(1.08) rotate(-3deg);opacity:1}55%{transform:translate(12vw,-16vh) scale(1.2) rotate(7deg);opacity:1}100%{transform:translate(75vw,-105vh) scale(1.5) rotate(18deg);opacity:0}}
+#card .album .thumbs{grid-template-columns:repeat(5,1fr)}
