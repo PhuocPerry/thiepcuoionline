@@ -152,6 +152,6 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 #card .khung-hoa .dp{bottom:0;right:0;transform:rotate(180deg)}
 #card .khung-hoa .fam-grid,#card .khung-hoa h2,#card .khung-hoa .tin,#card .khung-hoa .ten{position:relative}
 /* doa hoa xanh goc duoi trai phan gio le */
-#card section.fam{padding-bottom:150px!important}
-#card .fam .hoa-cuoi{position:absolute;left:0;bottom:0;width:60%;max-width:265px;height:auto;margin:0;transform:scaleY(-1);pointer-events:none}
+#card section.fam{padding-bottom:170px!important;overflow:hidden}
+#card .fam .hoa-cuoi{position:absolute;left:-30px;bottom:-14px;width:42%;max-width:180px;height:auto;margin:0;pointer-events:none}
 
