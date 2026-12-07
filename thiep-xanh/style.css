@@ -145,4 +145,14 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 .qp-in .qp-ten{font-size:1.2rem;font-weight:600;letter-spacing:2px;color:#fff6e0;margin-top:2px}
 .qp-in .qp-stk{font-size:1.5rem;letter-spacing:4px;font-variant-numeric:lining-nums;color:#e8d0a0}
 .qp-copy{margin-top:12px;padding:10px 26px;border:0;border-radius:40px;cursor:pointer;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1rem;letter-spacing:1px;color:#0b1f2e;background:linear-gradient(110deg,#f7ecd0,#d3b271 45%,#f4f1e8)}
+/* khung hoa xanh quanh thong tin le cuoi */
+#card .khung-hoa{position:relative;margin:0 -10px 36px;padding:128px 14px 124px}
+#card .khung-hoa::before{content:"";position:absolute;inset:16px;border:1px solid rgba(232,208,160,.55);outline:1px solid rgba(232,208,160,.25);outline-offset:-6px;pointer-events:none}
+#card .khung-hoa .kh{position:absolute;width:46%;max-width:215px;height:auto;margin:0;pointer-events:none}
+#card .khung-hoa .tt{top:0;left:0}
+#card .khung-hoa .tp{top:0;right:0}
+#card .khung-hoa .dt{bottom:0;left:0;transform:scaleX(-1)}
+#card .khung-hoa .dp{bottom:0;right:0}
+#card .khung-hoa .fam-grid,#card .khung-hoa h2,#card .khung-hoa .tin,#card .khung-hoa .ten{position:relative}
+#card .khung-hoa .fam-grid{padding:0 6px;gap:10px}
 
