@@ -156,16 +156,3 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 #card .fam .hoa-cuoi{position:absolute;right:0;bottom:0;width:64%;max-width:285px;height:auto;margin:0;transform:rotate(180deg);pointer-events:none}
 /* canh leo ngang duoi tieu de */
 #card .canh-leo{display:block;position:static;width:82%;max-width:320px;height:auto;margin:2px auto 22px}
-/* so luu but luxury */
-#card #rsvp{position:relative;max-width:380px;padding:30px 26px 28px;text-align:center;border:2px solid transparent;border-radius:20px;background:radial-gradient(circle at 50% 0,#1d4260,#0e2a40 45%,#081a29) padding-box,linear-gradient(135deg,#fbf7ea,#c7a45a 18%,#f4f2ee 38%,#a8873f 58%,#eae7df 78%,#c7a45a) border-box;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 30px rgba(232,208,160,.12);font-family:'Cormorant Garamond',serif;color:#f1e4c4}
-#card #rsvp::before{content:"";position:absolute;inset:7px;border:1px solid rgba(232,222,196,.4);border-radius:13px;pointer-events:none}
-#card #rsvp #denBox{position:relative}
-#card #rsvp .lb-script{font-family:'Pinyon Script',cursive;font-size:2.5rem;line-height:1.1;color:#e8d0a0;margin:0}
-#card #rsvp .lb-loi{font-style:italic;font-weight:500;font-size:1.02rem;opacity:.88;margin:4px 0 22px}
-#card #rsvp .lb-o{display:block;text-align:left;margin:0 0 18px}
-#card #rsvp .lb-o span{display:block;font-weight:600;font-size:.82rem;letter-spacing:3px;text-transform:uppercase;color:#d9bf85;margin-bottom:2px}
-#card #rsvp .lb-o input,#card #rsvp .lb-o textarea{display:block;box-sizing:border-box;width:100%;margin:0;padding:9px 2px;border:0;border-bottom:1px solid rgba(232,208,160,.45);border-radius:0;background:transparent;box-shadow:none;outline:0;color:#fff6e0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.15rem;resize:vertical;transition:border-color .3s,box-shadow .3s}
-#card #rsvp .lb-o input:focus,#card #rsvp .lb-o textarea:focus{border-bottom-color:#f4e6bf;box-shadow:0 1px 0 #f4e6bf}
-#card #rsvp .lb-o ::placeholder{color:rgba(241,228,196,.45);font-style:italic}
-#card #rsvp .btn{width:100%;margin:6px 0 0;padding:13px 20px;border:0;border-radius:40px;cursor:pointer;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.02rem;letter-spacing:3px;text-transform:uppercase;color:#0b1f2e;background:linear-gradient(110deg,#f7ecd0,#d3b271 45%,#f4f1e8)}
-
