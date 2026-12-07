@@ -10,7 +10,7 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 .invite{display:flex;align-items:center;justify-content:center;background:transparent;padding:16px}
 .invite::before{content:none}
 .iv-in{flex:0 0 auto;width:min(310px,86vw);height:408px;padding:20px 14px;gap:10px;justify-content:flex-start;overflow:hidden;border:1px solid rgba(232,208,160,.22);border-radius:7px;outline:0;color:var(--kem);background:var(--nen);box-shadow:0 0 50px rgba(232,208,160,.14)}
-.iv-in::before{inset:0;width:auto;height:auto;top:0;left:0;border:0;border-radius:0;background:url(anh/6-trang-tri/rong-phuong.webp) center/cover;opacity:.3}
+.iv-in::before{inset:0;width:auto;height:auto;top:0;left:0;border:0;border-radius:0;background:url(anh/6-trang-tri/rong-phuong.webp?v=2) center/cover;opacity:.3}
 .iv-in::after,.iv-in .iv-shine{content:none;display:none}
 .iv-in>*{position:relative;z-index:1}
 .iv-hy{flex:0 0 auto;width:60px;height:60px;border-radius:50%;background:var(--kem);color:#8a6f42;box-shadow:0 0 22px rgba(232,208,160,.45);animation:none}
@@ -32,7 +32,7 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 #card h2::after{content:none}
 #card .hero{order:1;height:430px!important;min-height:0!important;padding:0!important;background:none!important}
 .hero-ph,.ph-frame,.hy-frame,.scroll,.hero-txt small,.hero-orn,.hero-date,#card .when,.event .tl,.thumbs,.dots,#card .hero::after{display:none!important}
-#card section.hero::before{content:""!important;display:block;position:absolute;inset:0;background:url(anh/6-trang-tri/rong-phuong.webp) center/cover;opacity:.22}
+#card section.hero::before{content:""!important;display:block;position:absolute;inset:0;background:url(anh/6-trang-tri/rong-phuong.webp?v=2) center/cover;opacity:.22}
 #card .hero-txt{top:50%;bottom:auto!important;margin-top:-120px}
 #card .hero h1{font-family:'Pinyon Script',cursive;font-size:3.7rem!important;line-height:1.25;color:var(--kem);margin:0!important}
 #card .hero h1 em{font-family:'Pinyon Script',cursive;font-style:normal;font-size:.75em;color:var(--kem)}
