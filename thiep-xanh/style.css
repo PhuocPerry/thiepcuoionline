@@ -178,3 +178,18 @@ body{background:var(--nen);color:var(--kem);font-family:'Lora',serif;font-weight
 .hero-nhan{-webkit-mask:linear-gradient(180deg,#000 62%,transparent 100%);mask:linear-gradient(180deg,#000 62%,transparent 100%)}
 .hero-nhan::before{background:linear-gradient(180deg,rgba(12,29,43,.3) 0,rgba(12,29,43,0) 22%)}
 #card .hero{height:650px!important}
+.nha-wrap{display:flex;justify-content:center;gap:18px;margin:26px auto 6px;padding:0 12px}
+.nha-btn{flex:1;max-width:150px;border:1px solid rgba(224,194,138,.55);border-radius:18px 18px 14px 14px;background:linear-gradient(180deg,rgba(224,194,138,.12),rgba(224,194,138,.03));color:#e0c28a;padding:18px 10px 14px;cursor:pointer;font:inherit;box-shadow:0 10px 24px rgba(0,0,0,.25),inset 0 0 0 4px rgba(12,29,43,.35);transition:transform .3s,box-shadow .3s}
+.nha-btn svg{width:66px;height:66px;display:block;margin:0 auto 8px;filter:drop-shadow(0 0 6px rgba(224,194,138,.35));animation:3.2s ease-in-out infinite nhaNhun}
+.nha-btn:nth-child(2) svg{animation-delay:1.6s}
+.nha-btn b{display:block;font-size:1.05rem;letter-spacing:1px;text-transform:uppercase}
+.nha-btn small{display:block;font-size:.7rem;opacity:.65;margin-top:3px;color:#f4efe4}
+.nha-btn:hover,.nha-btn:active{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 18px rgba(224,194,138,.3),inset 0 0 0 4px rgba(12,29,43,.35)}
+@keyframes nhaNhun{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.nha-pop .nha-pm{font-size:.9rem;margin:6px 0 10px;opacity:.85}
+.nha-pop .nha-map{border-radius:12px;overflow:hidden;height:220px;margin:0 4px 10px;border:1px solid rgba(168,135,63,.5)}
+.nha-pop .nha-map iframe{width:100%;height:100%;border:0;display:block}
+.nha-pop .nha-dc{font-size:.88rem;line-height:1.5;margin:0 6px 12px}
+.nha-pop .nha-dc small{opacity:.7}
+.nha-pop .nha-cd{display:inline-block;margin-bottom:6px}
+.nha-pop .nha-cd{border:0;border-radius:40px;background:#f1e4c4;color:#14110a;font-family:"Lora",serif;letter-spacing:1px;font-size:.85rem;padding:11px 30px}
